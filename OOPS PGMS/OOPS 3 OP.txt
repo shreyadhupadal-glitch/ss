@@ -1,0 +1,20 @@
+Enter number of students: 2
+
+Enter details of Student 1
+Enter USN: 2BU25CB082
+Enter Name: Shreya
+Enter Branch: CSBS
+Enter Phone: 8965432567
+
+Enter details of Student 2
+Enter USN: 2BU25CB055
+Enter Name: Pooja
+Enter Branch: CSBS
+Enter Phone: 9563143690
+
+-----------------------------------------------------------------
+USN             NAME                 BRANCH          PHONE          
+-----------------------------------------------------------------
+2BU25CB082      Shreya               CSBS            8965432567     
+2BU25CB055      Pooja                CSBS            9563143690     
+-----------------------------------------------------------------

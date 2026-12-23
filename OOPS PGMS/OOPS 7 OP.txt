@@ -1,0 +1,9 @@
+Enter numerator:30
+Enter denominator:2
+Result =15
+Finally block executed.
+
+Enter numerator:30
+Enter denominator:0
+Exception:Division by zero is not allowed.
+Finally block executed.
